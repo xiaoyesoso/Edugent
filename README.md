@@ -1,6 +1,6 @@
-# DeepAgents 教育场景垂类 Agent 能力平台
+# Edugent
 
-DeepAgents 是面向教育场景的垂类 Agent 能力平台，覆盖「AI 自主学习 Claw」与「备课场景 Agent」两条业务线。
+Edugent 是面向教育场景的垂类 Agent 能力平台，覆盖「AI 自主学习 Claw」与「备课场景 Agent」两条业务线。
 
 ## 核心能力
 
@@ -107,7 +107,6 @@ Edugent/
 ## 文档
 
 - [产品需求文档](./DeepAgents_Education_PRD.md)
-- [OpenSpec 变更记录](./openspec/)
 
 ## License
 
