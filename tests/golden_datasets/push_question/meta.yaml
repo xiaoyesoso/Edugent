@@ -1,0 +1,6 @@
+name: push_question
+version: "0.1.0"
+size: placeholder
+target_size: 2000
+update_freq: monthly
+owner: edu-team

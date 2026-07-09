@@ -1,0 +1,39 @@
+# Tool Spec
+
+## Tool ID
+
+{{ tool_id }}
+
+## 功能描述
+
+{{ description }}
+
+## 输入 Schema
+
+```json
+{{ input_schema | tojson(indent=2) }}
+```
+
+## 输出 Schema
+
+```json
+{{ output_schema | tojson(indent=2) }}
+```
+
+## 副作用
+
+{{ side_effects }}
+
+## 幂等性
+
+{{ idempotent }}
+
+## 超时（秒）
+
+{{ timeout }}
+
+## 错误码
+
+{% for code in error_codes %}
+- {{ code }}
+{% endfor %}

@@ -1,0 +1,55 @@
+# Agent Spec
+
+## Agent ID
+
+{{ agent_id }}
+
+## 版本
+
+{{ version }}
+
+## 所属场景
+
+{{ scenario }}
+
+## 功能描述
+
+{{ description }}
+
+## 输入 Schema
+
+```json
+{{ input_schema | tojson(indent=2) }}
+```
+
+## 输出 Schema
+
+```json
+{{ output_schema | tojson(indent=2) }}
+```
+
+## 触发条件
+
+{{ trigger_condition }}
+
+## 执行步骤
+
+{% for step in execution_steps %}
+{{ loop.index }}. {{ step }}
+{% endfor %}
+
+## 成功标准
+
+{{ success_criteria }}
+
+## 失败处理
+
+{{ failure_handling }}
+
+## 安全约束
+
+{{ safety_constraints }}
+
+## 性能约束
+
+{{ performance_constraints }}

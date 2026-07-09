@@ -1,0 +1,10 @@
+{"input": "为高一数学'函数的概念与性质'设计一节40分钟教案", "expected_output": {"duration": 40, "objectives": ["理解函数定义", "掌握单调性判断"], "activities": 3}, "metadata": {"difficulty": "medium", "subject": "math"}}
+{"input": "为初二物理'浮力'设计探究式教案", "expected_output": {"duration": 45, "objectives": ["理解阿基米德原理", "掌握浮力公式"], "experiments": 1}, "metadata": {"difficulty": "medium", "subject": "physics"}}
+{"input": "为高三化学'氧化还原反应'设计复习课教案", "expected_output": {"duration": 40, "objectives": ["配平方程式", "判断氧化剂还原剂"], "exercises": 5}, "metadata": {"difficulty": "hard", "subject": "chemistry"}}
+{"input": "为高一生物'细胞分裂'设计教案，含实验环节", "expected_output": {"duration": 45, "objectives": ["理解有丝分裂", "观察洋葱根尖"], "experiments": 1}, "metadata": {"difficulty": "medium", "subject": "biology"}}
+{"input": "为初一数学'有理数加减法'设计入门教案", "expected_output": {"duration": 40, "objectives": ["掌握符号法则", "熟练运算"], "activities": 4}, "metadata": {"difficulty": "easy", "subject": "math"}}
+{"input": "为高二物理'电磁感应'设计实验探究教案", "expected_output": {"duration": 45, "objectives": ["理解法拉第定律", "验证楞次定律"], "experiments": 2}, "metadata": {"difficulty": "hard", "subject": "physics"}}
+{"input": "为高一英语阅读课设计教案，主题为环保", "expected_output": {"duration": 40, "objectives": ["略读精读技巧", "环保词汇"], "activities": 3}, "metadata": {"difficulty": "medium", "subject": "english"}}
+{"input": "为初三化学'酸碱盐'设计单元复习教案", "expected_output": {"duration": 45, "objectives": ["掌握反应规律", "判断产物"], "exercises": 6}, "metadata": {"difficulty": "hard", "subject": "chemistry"}}
+{"input": "为高二数学'导数应用'设计教案，含最值问题", "expected_output": {"duration": 40, "objectives": ["求导法则", "最值求解"], "activities": 3}, "metadata": {"difficulty": "hard", "subject": "math"}}
+{"input": "为初一生物'光合作用'设计教案，含模型演示", "expected_output": {"duration": 40, "objectives": ["理解光反应", "理解暗反应"], "activities": 3}, "metadata": {"difficulty": "easy", "subject": "biology"}}

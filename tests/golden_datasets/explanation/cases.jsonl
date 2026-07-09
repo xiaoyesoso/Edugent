@@ -1,0 +1,10 @@
+{"input": "解释什么是导数及其几何意义", "expected_output": {"definition": "切线斜率", "formula": "lim(Δx->0) f(x+Δx)-f(x)/Δx", "geometric_meaning": "切线斜率"}, "metadata": {"difficulty": "medium", "subject": "math"}}
+{"input": "解释牛顿第二定律的内容和适用条件", "expected_output": {"formula": "F=ma", "conditions": ["宏观物体", "低速运动", "惯性参考系"]}, "metadata": {"difficulty": "easy", "subject": "physics"}}
+{"input": "解释氧化还原反应中电子转移的本质", "expected_output": {"essence": "电子得失", "oxidation": "失电子", "reduction": "得电子"}, "metadata": {"difficulty": "medium", "subject": "chemistry"}}
+{"input": "解释DNA复制的半保留复制机制", "expected_output": {"mechanism": "半保留复制", "enzymes": ["DNA聚合酶", "解旋酶"], "direction": "5'到3'"}, "metadata": {"difficulty": "hard", "subject": "biology"}}
+{"input": "解释什么是线性无关及其判定方法", "expected_output": {"definition": "不存在不全为零的标量使线性组合为零", "methods": ["行列式法", "定义法"]}, "metadata": {"difficulty": "hard", "subject": "math"}}
+{"input": "解释热力学第二定律的克劳修斯表述", "expected_output": {"statement": "热量不能自发从低温传到高温", "essence": "熵增原理"}, "metadata": {"difficulty": "medium", "subject": "physics"}}
+{"input": "解释化学平衡常数的意义和影响因素", "expected_output": {"meaning": "反应程度", "factors": ["温度"], "unaffected_by": ["浓度", "压强", "催化剂"]}, "metadata": {"difficulty": "medium", "subject": "chemistry"}}
+{"input": "解释生态系统中能量流动的特点", "expected_output": {"characteristics": ["单向流动", "逐级递减"], "efficiency": "10%-20%"}, "metadata": {"difficulty": "easy", "subject": "biology"}}
+{"input": "解释概率论中的贝叶斯定理", "expected_output": {"formula": "P(A|B) = P(B|A)P(A)/P(B)", "application": "逆概率推断"}, "metadata": {"difficulty": "hard", "subject": "math"}}
+{"input": "解释电磁波谱中可见光的波长范围", "expected_output": {"range": "380-750nm", "colors": ["红", "橙", "黄", "绿", "蓝", "靛", "紫"]}, "metadata": {"difficulty": "easy", "subject": "physics"}}

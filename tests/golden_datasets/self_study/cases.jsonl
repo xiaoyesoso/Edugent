@@ -1,0 +1,10 @@
+{"input": "解一元二次方程 x^2 - 5x + 6 = 0", "expected_output": {"roots": [2, 3], "method": "因式分解"}, "metadata": {"difficulty": "easy", "subject": "math"}}
+{"input": "求函数 f(x) = x^3 - 3x 的极值", "expected_output": {"max": 2, "min": -2, "critical_points": [-1, 1]}, "metadata": {"difficulty": "medium", "subject": "math"}}
+{"input": "计算 lim(x->0) sin(x)/x", "expected_output": {"value": 1, "method": "重要极限"}, "metadata": {"difficulty": "easy", "subject": "math"}}
+{"input": "求不定积分 ∫(2x + 1)dx", "expected_output": {"result": "x^2 + x + C", "method": "幂函数积分"}, "metadata": {"difficulty": "easy", "subject": "math"}}
+{"input": "判断级数 Σ(1/n^2)的收敛性", "expected_output": {"convergent": true, "sum": "π^2/6", "method": "p级数判别"}, "metadata": {"difficulty": "medium", "subject": "math"}}
+{"input": "牛顿第二定律应用：质量2kg物体受10N力，求加速度", "expected_output": {"acceleration": 5, "unit": "m/s^2"}, "metadata": {"difficulty": "easy", "subject": "physics"}}
+{"input": "计算标准状况下1mol气体体积", "expected_output": {"volume": 22.4, "unit": "L"}, "metadata": {"difficulty": "easy", "subject": "chemistry"}}
+{"input": "DNA双螺旋结构的碱基配对原则是什么", "expected_output": {"pairs": ["A-T", "C-G"], "bonds": {"A-T": 2, "C-G": 3}}, "metadata": {"difficulty": "easy", "subject": "biology"}}
+{"input": "求矩阵 [[1,2],[3,4]] 的行列式", "expected_output": {"determinant": -2}, "metadata": {"difficulty": "medium", "subject": "math"}}
+{"input": "解释光合作用的光反应阶段", "expected_output": {"location": "类囊体膜", "products": ["ATP", "NADPH", "O2"], "reactants": ["H2O", "光能"]}, "metadata": {"difficulty": "medium", "subject": "biology"}}

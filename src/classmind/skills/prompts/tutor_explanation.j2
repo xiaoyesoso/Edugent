@@ -1,0 +1,19 @@
+请讲解以下题目：{{ question }}
+{% if parsed %}
+结构：{{ parsed }}
+{% endif %}
+{% if kg %}
+关联：{{ kg }}
+{% endif %}
+{% if student_answer %}
+## 学生答案
+{{ student_answer }}
+{% endif %}
+{% if knowledge_points %}
+## 相关知识点
+{% for kp in knowledge_points %}
+- {{ kp }}
+{% endfor %}
+{% endif %}
+返回 JSON（只返回 JSON，不要其它文字）：
+{% raw %}{{ "explanation": "...", "source": "教材章节或知识图谱引用", "confidence": 0.0 }}{% endraw %}

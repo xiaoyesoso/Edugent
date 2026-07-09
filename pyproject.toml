@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "classmind"
+version = "0.1.0"
+description = "教育场景垂类 Agent 能力平台（OpenSpec 阶段一最小切片）"
+requires-python = ">=3.10"
+dependencies = [
+    "agentscope>=0.1.0,<1.0",
+    "openai>=1.83.0",
+    "pydantic>=2.11.10",
+    "tenacity>=9.1.2",
+    "jinja2>=3.1.6",
+    "tiktoken>=0.8.0",
+    "httpx>=0.28.1",
+    "redis>=7.1.0",
+    "fakeredis>=2.33.0",
+    "chromadb>=1.1.1",
+    "openpyxl>=3.1.5",
+    "pypdf>=6.5.0",
+    "Pillow>=10.4.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "sse-starlette>=2.1.0",
+    "pydantic-settings>=2.5.0",
+    "python-jose[cryptography]>=3.3.0",
+    "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "pytest-asyncio>=0.21",
+    "httpx>=0.28.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

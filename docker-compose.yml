@@ -1,0 +1,33 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8765:8765"
+    environment:
+      - CLASSMIND_FAKE_MODE=0
+      - PYTHONPATH=/app/src
+      - CLASSMIND_DB_PATH=/app/data/classmind.db
+      - SILICONFLOW_API_KEY=sk-takazilpyhuguighermemnopcuxqogcasthddrwnpgnjthkp
+      - SILICONFLOW_MODEL=moonshotai/Kimi-K2.7-Code
+      - SILICONFLOW_BASE_URL=https://api.siliconflow.cn/v1
+    volumes:
+      - classmind_data:/app/data
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "5180:5180"
+    environment:
+      - BACKEND_HOST=backend
+      - BACKEND_PORT=8765
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  classmind_data:

@@ -1,0 +1,12 @@
+FROM docker.m.daocloud.io/library/node:20-slim
+
+WORKDIR /app
+
+COPY web/package.json web/package-lock.json* ./
+RUN npm install
+
+COPY web/ ./
+
+EXPOSE 5180
+
+CMD ["npx", "vite", "--host", "0.0.0.0", "--port", "5180"]

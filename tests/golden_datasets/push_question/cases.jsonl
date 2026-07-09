@@ -1,0 +1,10 @@
+{"input": "向学生推送一道二次函数求最值的题目", "expected_output": {"type": "objective", "topic": "二次函数最值", "difficulty": "medium"}, "metadata": {"difficulty": "medium", "subject": "math"}}
+{"input": "向学生推送一道浮力计算的题目", "expected_output": {"type": "objective", "topic": "浮力", "difficulty": "medium"}, "metadata": {"difficulty": "medium", "subject": "physics"}}
+{"input": "向学生推送一道化学方程式配平的题目", "expected_output": {"type": "objective", "topic": "氧化还原配平", "difficulty": "hard"}, "metadata": {"difficulty": "hard", "subject": "chemistry"}}
+{"input": "向学生推送一道遗传学分析的题目", "expected_output": {"type": "subjective", "topic": "孟德尔遗传", "difficulty": "hard"}, "metadata": {"difficulty": "hard", "subject": "biology"}}
+{"input": "向学生推送一道三角函数化简的题目", "expected_output": {"type": "objective", "topic": "三角恒等变换", "difficulty": "medium"}, "metadata": {"difficulty": "medium", "subject": "math"}}
+{"input": "向学生推送一道电路分析的题目", "expected_output": {"type": "objective", "topic": "欧姆定律", "difficulty": "easy"}, "metadata": {"difficulty": "easy", "subject": "physics"}}
+{"input": "向学生推送一道英语完形填空", "expected_output": {"type": "subjective", "topic": "阅读理解", "difficulty": "medium"}, "metadata": {"difficulty": "medium", "subject": "english"}}
+{"input": "向学生推送一道概率统计的题目", "expected_output": {"type": "objective", "topic": "条件概率", "difficulty": "medium"}, "metadata": {"difficulty": "medium", "subject": "math"}}
+{"input": "向学生推送一道有机化学推断的题目", "expected_output": {"type": "subjective", "topic": "有机物结构", "difficulty": "hard"}, "metadata": {"difficulty": "hard", "subject": "chemistry"}}
+{"input": "向学生推送一道向量运算的题目", "expected_output": {"type": "objective", "topic": "向量点积", "difficulty": "easy"}, "metadata": {"difficulty": "easy", "subject": "math"}}
